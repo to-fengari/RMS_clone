@@ -1,1 +1,5 @@
-<Solution />
+<Solution>
+  <Project Path="RMS.App/RMS.App.csproj" Id="8c63d97d-be6d-47f3-94e7-f35bf68b3575" />
+  <Project Path="RMS.Domain/RMS.Domain.csproj" Id="79d8319e-8ff0-45ea-a7db-ddbd4edeebc6" />
+  <Project Path="RMS.Infrastructure/RMS.Infrastructure.csproj" Id="e23b55cc-d9e9-4799-b641-cc4ca2da0150" />
+</Solution>
